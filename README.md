@@ -160,6 +160,6 @@ python3 -m unittest discover -s tests -t .
 
 ---
 
-## Author
+## Author-Manmohan Sharma
 
 Built as a hands-on cybersecurity project to learn SOC detection engineering, SIEM integration, and incident response reporting from the ground up — not from a pre-built tool.
